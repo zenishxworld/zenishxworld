@@ -51,7 +51,7 @@ Currently exploring **Web3**, **algorithmic trading strategies**, and planning t
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/zenish-patel)  
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail)](mailto:zenishpatel2004@gmail.com)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=flat-square&logo=github)](https://github.com/zenishxworld)
+[![ApexDeploy](https://img.shields.io/badge/ApexDeploy-00D9FF?style=flat-square&logo=github)](https://apexdeploy.in)
 
 ---
 
