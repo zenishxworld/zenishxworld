@@ -76,7 +76,7 @@ and pursuing a Master's in CS abroad.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://linkedin.com/in/zenish-patel)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=ffffff)]([https://linkedin.com/in/zenish-patel](https://www.linkedin.com/in/zenishxworld/))
 [![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:zenishpatel2004@gmail.com)
 [![ApexDeploy](https://img.shields.io/badge/ApexDeploy-000000?style=for-the-badge&logo=github&logoColor=ffffff)](https://apexdeploy.in)
 
